@@ -21,5 +21,7 @@
 > Dica: Visual Studio Code
 
 
+## Sempre que possível, leia os README
+> Arquivos que explicam o que foi feito, como, avisos e dicas
 
 
